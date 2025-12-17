@@ -6,7 +6,7 @@
 
 | 항목 | 사양 |
 |------|------|
-| **Hardware** | Apple Silicon Mac |
+| **Hardware** | Apple Silicon Mac M2(8+8 core, 16GB memory), MacBook Air  |
 | **OS** | macOS (Darwin 25.2.0) |
 | **Date** | 2025-12-14 |
 
